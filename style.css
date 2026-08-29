@@ -1,0 +1,86 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    width: 500px;
+    height: 900px;
+    background-color: black;
+    border-radius: 2em;
+}
+
+.numbers {
+    height: 37.5%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: end;
+    font-size: 64px;
+}
+
+.inputs{
+    padding: 8px;
+    padding-right: 16px;
+    color: white;
+}
+
+.buttons {
+    display: flex;
+    height: 62.5%;
+}
+
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 16px;
+    width: 100%;
+    color: white;
+    padding: 16px;
+}
+
+.parent > div{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 32px;
+}
+
+.div17 {
+    grid-column: span 2 / span 2;
+    border-radius: 999999px !important;
+}
+
+.div18 {
+    grid-column-start: 3;
+}
+
+.div19 {
+    grid-column-start: 4;
+}
+
+.up{
+    background-color: grey;
+}
+.numb{
+    background-color: rgb(55, 55, 55);
+}
+.right{
+    background-color: orange;
+}
+        
+.parent > div:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+
